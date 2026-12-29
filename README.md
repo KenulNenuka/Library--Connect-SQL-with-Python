@@ -4,6 +4,8 @@
 
 With Python installed, open a terminal in the directory containing `library_cli.py` and `libraryDB.sqlite`, then run `python library_cli.py`.
 
+The CLI can change the database. Make a copy of `libraryDB.sqlite` before testing add, update, delete, borrow, or return operations.
+
 ## Important Setup Requirements
 
 1. **Database Tool Required**: You need to use a tool that supports SQLite (e.g., DB Browser for SQLite, SQLiteStudio)
