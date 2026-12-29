@@ -1,5 +1,9 @@
 # Library Database Setup
 
+## Run the CLI
+
+With Python installed, open a terminal in the directory containing `library_cli.py` and `libraryDB.sqlite`, then run `python library_cli.py`.
+
 ## Important Setup Requirements
 
 1. **Database Tool Required**: You need to use a tool that supports SQLite (e.g., DB Browser for SQLite, SQLiteStudio)
