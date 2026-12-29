@@ -8,7 +8,7 @@ The CLI can change the database. Make a copy of `libraryDB.sqlite` before testin
 
 ## Important Setup Requirements
 
-1. **Database Tool Required**: You need to use a tool that supports SQLite (e.g., DB Browser for SQLite, SQLiteStudio)
+1. **SQLite Tool (Optional)**: The CLI uses Python's built-in `sqlite3` module. A SQLite browser (e.g., DB Browser for SQLite or SQLiteStudio) can be used to inspect the database.
 2. **File Location**: You must keep both the database file and your Python script in the same directory for proper functionality
 
 ## Database Overview
